@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="img/favicon.ico" />
+  <title>Muhamad Reza Pahlevi | Portofolio</title>
+  <meta name="description"
+    content="Portofolio Muhamad Reza Pahlevi, lulusan S1 Teknik Informatika Universitas Islam Nusantara (IPK 3.83). Fokus pada Web Development, Full Stack Development, dan IT Support." />
+
+  <!-- Google Fonts: Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+
+  <!-- Custom 60-30-10 Editorial Theme -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="antialiased selection:bg-[#FD5B35] selection:text-white">
+  <!-- Full-Page Three.js 3D Geometric Background -->
+  <canvas id="bg-canvas" class="pointer-events-none fixed inset-0 z-0 h-full w-full" aria-hidden="true"></canvas>
+
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Floating Glass Pill Navigation Bar -->
+  <header class="sticky top-0 z-50 px-4 pt-2.5 sm:px-6">
+    <div class="glass-nav mx-auto flex max-w-[1200px] items-center justify-between px-4 py-2">
+      <!-- Desktop 6-Item Navigation (kiri) -->
+      <nav aria-label="Navigasi utama" class="hidden items-center gap-1 lg:flex">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#keahlian" class="nav-link">Keahlian</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <!-- Right Utility Controls -->
+      <div class="ml-auto flex items-center gap-2">
+        <a href="https://github.com/MRezaPhlv22" target="_blank" rel="noopener"
+          class="icon-btn inline-flex h-9 w-9 items-center justify-center" aria-label="GitHub" title="GitHub">
+          <i class="ph ph-github-logo text-base" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/muhamad-reza-pahlevi-b92114237/" target="_blank" rel="noopener"
+          class="icon-btn hidden h-9 w-9 items-center justify-center sm:inline-flex" aria-label="LinkedIn"
+          title="LinkedIn">
+          <i class="ph ph-linkedin-logo text-base" aria-hidden="true"></i>
+        </a>
+
+        <!-- TODO: ganti href dengan link CV asli -->
+        <a href="cv/CV-Muhamad-Reza-Pahlevi.pdf" target="_blank" rel="noopener"
+          class="btn-outline inline-flex min-h-[36px] items-center justify-center gap-1.5 px-3.5 py-1.5 text-[13px]">
+          <i class="ph ph-file-text text-sm text-accent" aria-hidden="true"></i>
+          <span class="hidden sm:inline">Lihat&nbsp;</span><span>CV</span>
+        </a>
+
+        <a href="#kontak"
+          class="btn-navy hidden min-h-[36px] items-center justify-center gap-1.5 px-3.5 py-1.5 text-[13px] sm:inline-flex">
+          <i class="ph ph-chat-circle-dots text-sm text-[#FD5B35]" aria-hidden="true"></i>
+          <span>Kontak</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button"
+          class="icon-btn inline-flex h-10 w-10 items-center justify-center lg:hidden" aria-label="Buka menu navigasi"
+          aria-expanded="false" aria-controls="mobile-menu">
+          <i id="mobile-menu-icon" class="ph ph-list text-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-drawer mx-auto mt-2 hidden max-w-[1200px] p-3 lg:hidden"
+      aria-label="Menu mobile">
+      <nav class="flex flex-col gap-1">
+        <a href="#beranda"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Beranda</a>
+        <a href="#tentang"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Tentang</a>
+        <a href="#pengalaman"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Pengalaman</a>
+        <a href="#proyek"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Proyek</a>
+        <a href="#keahlian"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Keahlian</a>
+        <a href="#kontak"
+          class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="relative z-10">
+    <!-- 00 // BERANDA (Hero) -->
+    <section id="beranda" class="section-divider relative overflow-hidden border-b py-6 sm:py-8 lg:py-8">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div class="section-pill mb-3">
+              <span class="section-pill-dot" aria-hidden="true"></span>
+              <span>Portofolio</span>
+            </div>
+
+            <h1 id="hero-headline"
+              class="hero-title text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[54px] lg:leading-[1.08]">
+              Muhamad Reza Pahlevi
+            </h1>
+
+            <p class="mt-3 font-mono text-xl font-semibold text-navy sm:text-2xl lg:text-[26px]">
+              <span class="text-accent">&gt;</span> <span id="typed-role">Full Stack Web Developer</span><span
+                class="typing-cursor" aria-hidden="true"></span>
+            </p>
+
+            <p class="mt-3 max-w-[540px] text-base leading-relaxed text-navy-muted">
+              Fresh Graduate S1 Teknik Informatika Universitas Islam Nusantara. Membangun aplikasi web yang terstruktur
+              sekaligus menjaga keandalan sistem dan dukungan teknis pengguna.
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="#proyek" class="btn-navy inline-flex min-h-[44px] items-center gap-2 px-5 py-2.5 text-sm">
+                <span>Lihat Proyek</span>
+                <i class="ph ph-arrow-down-right text-base text-[#FD5B35]" aria-hidden="true"></i>
+              </a>
+              <a href="#kontak" class="btn-navy inline-flex min-h-[44px] items-center gap-2 px-5 py-2.5 text-sm">
+                <i class="ph ph-chat-circle-dots text-base text-[#FD5B35]" aria-hidden="true"></i>
+                <span>Hubungi Saya</span>
+              </a>
+              <a href="https://github.com/MRezaPhlv22" target="_blank" rel="noopener"
+                class="btn-outline inline-flex min-h-[44px] items-center gap-2 px-4 py-2.5 text-sm">
+                <i class="ph ph-github-logo text-base text-accent" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <!-- Factual Highlights Strip: IPK + Lokasi -->
+            <dl class="section-divider mt-6 grid max-w-xl grid-cols-2 gap-4 border-t pt-4">
+              <div>
+                <dt class="font-mono text-[11px] uppercase text-navy-muted">IPK Akhir</dt>
+                <dd class="mt-1 font-mono text-lg font-bold text-navy sm:text-xl">3.83 <span
+                    class="text-xs font-normal text-navy-muted">/ 4.00</span></dd>
+              </div>
+              <div>
+                <dt class="font-mono text-[11px] uppercase text-navy-muted">Lokasi</dt>
+                <dd class="mt-1 text-sm font-bold text-navy sm:text-base">Bandung, Jawa Barat, ID</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Hero Portrait with Smooth Bottom Mask Fade -->
+          <div class="flex justify-center lg:col-span-5 lg:justify-end">
+            <div class="relative w-full max-w-[320px] sm:max-w-[350px] lg:max-w-[360px]">
+              <img src="img/Foto_gaya.png" alt="Muhamad Reza Pahlevi" width="420" height="525" fetchpriority="high"
+                class="hero-portrait h-auto w-full object-contain drop-shadow-[0_18px_24px_rgba(24,31,57,0.18)]" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // TENTANG -->
+    <section id="tentang" class="section-divider border-b py-20 sm:py-24">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div class="section-pill">
+          <span class="section-pill-dot" aria-hidden="true"></span>
+          <span>01 // Tentang</span>
+        </div>
+        <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+          Tentang Saya
+        </h2>
+
+        <div class="mt-8 grid items-start gap-8 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-6">
+          <!-- Kartu Identitas Digital (kiri) -->
+          <div id="id-card" class="navy-block reveal-el w-full max-w-[300px] overflow-hidden p-3" role="button"
+            tabindex="0" aria-pressed="false" aria-label="Buka kartu identitas digital">
+            <div class="id-card-stage">
+              <div class="id-card-flip">
+                <div class="id-card-face id-card-front">
+
+                  <div class="mx-auto mt-1 w-full max-w-[190px] overflow-hidden rounded-lg bg-[#0B1120]">
+                    <img src="img/Pas Foto Latar Merah.jpeg" alt="Pas foto Muhamad Reza Pahlevi"
+                      class="id-card-photo h-auto w-full" />
+                  </div>
+
+                  <div class="mt-2 text-center">
+                    <!-- <p class="font-mono text-[10px] uppercase tracking-wider id-card-label">Muhamad Reza Pahlevi</p> -->
+                    <p class="mt-0.5 text-xs font-semibold id-card-value">Muhamad Reza Pahlevi</p>
+                    <div class="mt-2 inline-flex rounded-full border border-[#FD5B35]/50 bg-[#FD5B35]/15 px-3 py-1">
+                      <span class="font-mono text-[9px] font-bold text-[#FD5B35]">SIAP KERJA</span>
+                    </div>
+                  </div>
+
+                  <dl class="mt-2 grid grid-cols-3 gap-1 text-center">
+                    <div>
+                      <dt class="font-mono text-[9px] uppercase tracking-wider id-card-label">Prodi</dt>
+                      <dd class="mt-0.5 text-[11px] font-semibold id-card-value">S1 Teknik Informatika</dd>
+                    </div>
+                    <div>
+                      <dt class="font-mono text-[9px] uppercase tracking-wider id-card-label">Angkatan</dt>
+                      <dd class="mt-0.5 text-[11px] font-semibold id-card-value">2022</dd>
+                    </div>
+                    <div>
+                      <dt class="font-mono text-[9px] uppercase tracking-wider id-card-label">Lulus</dt>
+                      <dd class="mt-0.5 text-[11px] font-semibold id-card-value">2026</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="id-card-face id-card-back">
+                  <dl class="space-y-2">
+                    <div class="flex items-center justify-between rounded-lg px-3 py-1">
+                      <dt class="text-[10px] id-card-label">Tempat Lahir</dt>
+                      <dd class="text-xs font-medium id-card-value">Bandung</dd>
+                    </div>
+                    <div class="flex items-center justify-between rounded-lg px-3 py-1">
+                      <dt class="text-[10px] id-card-label">Tanggal Lahir</dt>
+                      <dd class="text-xs font-medium id-card-value">22 Oktober 2003</dd>
+                    </div>
+                    <div class="flex items-center justify-between rounded-lg px-3 py-1">
+                      <dt class="text-[10px] id-card-label">Domisili</dt>
+                      <dd class="text-xs font-medium id-card-value">Majalaya, Bandung</dd>
+                    </div>
+                    <div
+                      class="flex items-center justify-between rounded-lg border border-[#FD5B35]/50 bg-[#FD5B35]/15 px-3 py-1">
+                      <dt class="text-[10px] id-card-label">IPK</dt>
+                      <dd class="font-mono font-bold text-[#FD5B35]">3.83 / 4.00</dd>
+                    </div>
+                    <div class="flex items-center justify-between rounded-lg px-3 py-1">
+                      <dt class="text-[10px] id-card-label">Status</dt>
+                      <dd class="font-mono text-xs id-card-value">Siap Bekerja</dd>
+                    </div>
+                  </dl>
+
+                  <!-- <div class="id-card-sign mt-4 text-center">
+                  <svg class="id-card-value h-7 w-32" viewBox="0 0 112 26" fill="none" aria-hidden="true">
+                    <path d="M4 20 C 12 6, 22 24, 32 12 S 52 22, 64 10 S 92 18, 108 12" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                  </svg>
+                  <p class="mt-1 font-mono text-[9px] uppercase tracking-wider text-[#F2EEE5]/65">Tanda Tangan Pemegang Kartu</p>
+                </div> -->
+                </div>
+              </div>
+            </div>
+            <p class="id-card-label id-card-hint mt-2 block text-center font-mono text-[9px] uppercase tracking-wider">
+              Klik untuk sisi B</p>
+          </div>
+
+          <div class="editorial-card reveal-el p-6 sm:p-8">
+            <p class="text-base leading-relaxed text-navy-muted">
+              Saya <span class="font-semibold text-navy">Muhamad Reza Pahlevi</span>, lulusan <span
+                class="font-semibold text-navy">S1 Teknik Informatika</span> dari <span
+                class="font-semibold text-navy">Universitas Islam Nusantara (UNINUS)</span>. Saya terbiasa membangun
+              aplikasi web yang terstruktur dari sisi antarmuka hingga logika server, serta menangani pemeliharaan
+              perangkat keras, jaringan lokal, dan dukungan teknis pengguna.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-navy-muted">
+              Memiliki pengalaman magang sebagai <span class="font-semibold text-navy">Web Developer</span> di <span
+                class="font-semibold text-navy">PT Radar Telekomunikasi Indonesia</span> dan <span
+                class="font-semibold text-navy">IT Support</span> di <span class="font-semibold text-navy">Kantor
+                Kecamatan Gedebage</span>. Memahami pengembangan aplikasi web, konfigurasi sistem operasi Windows maupun Linux, troubleshooting hardware dan software, serta kemampuan dalam pengolahan data, penyusunan dokumen, pembuatan laporan, dan rekapitulasi.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-navy-muted">
+              Terbiasa bekerja secara mandiri maupun dalam tim, disiplin, bertanggung jawab, mudah beradaptasi, serta
+              memiliki semangat belajar tinggi. Siap berkontribusi secara nyata dan profesional serta terus berkembang
+              di industri teknologi.
+            </p>
+            <div class="section-divider mt-4 border-t pt-2">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Fokus Pengembangan &amp;
+                Dukungan</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <span class="badge-tag font-mono text-xs">Web Development</span>
+                <span class="badge-tag font-mono text-xs">Full Stack</span>
+                <span class="badge-tag font-mono text-xs">REST API</span>
+                <span class="badge-tag font-mono text-xs">IT Support</span>
+                <span class="badge-tag font-mono text-xs">Troubleshooting</span>
+                <span class="badge-tag font-mono text-xs">Microsoft Office</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // PENGALAMAN (timeline, data-driven di main.js) -->
+    <section id="pengalaman" class="section-divider border-b py-20 sm:py-24">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <div class="section-pill">
+            <span class="section-pill-dot" aria-hidden="true"></span>
+            <span>02 // Pengalaman</span>
+          </div>
+          <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+            Pengalaman Kerja &amp; Organisasi
+          </h2>
+          <p class="mt-2 text-sm text-navy-muted sm:text-base">
+            Pengalaman kerja/magang dan organisasi beserta dokumentasinya.
+          </p>
+        </div>
+
+        <div id="experience-list" class="mt-12 space-y-14">
+          <!-- Pengalaman Kerja -->
+          <div class="exp-group">
+            <div class="exp-group-head reveal-el">
+              <div class="icon-box flex h-10 w-10 items-center justify-center">
+                <i class="ph ph-briefcase text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-navy">Pengalaman Kerja</h3>
+                <p class="text-xs text-navy-muted">Pekerjaan, magang, dan praktik kerja lapangan.</p>
+              </div>
+            </div>
+
+            <div class="exp-timeline">
+              <div class="exp-rail" aria-hidden="true"></div>
+              <div class="exp-rail-fill" aria-hidden="true"></div>
+              <div class="space-y-4">
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="radar-telekomunikasi"
+                    aria-label="Lihat detail Web Developer di PT Radar Telekomunikasi Indonesia">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <img src="img/Magang RTI/FotoBersama2(pegang hasil web).jpg"
+                          alt="Foto kegiatan magang PT Radar Telekomunikasi Indonesia" class="exp-thumb-media"
+                          loading="lazy" />
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/Logo/logo_rti.png" alt="Logo PT Radar Telekomunikasi Indonesia" loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="RT" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">Web Developer</span>
+                            <span class="block text-xs font-semibold text-navy-muted">PT Radar Telekomunikasi
+                              Indonesia</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Oktober 2025 – Januari 2026</span>
+                          <span class="badge-tag font-mono text-[10px]">Magang</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="kecamatan-gedebage"
+                    aria-label="Lihat detail IT Support di Kantor Kecamatan Gedebage">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <img src="img/PKL Kecamatan Gedebage/Sertifikat PKL M Reza P.jpeg"
+                          alt="Foto kegiatan PKL Kantor Kecamatan Gedebage" class="exp-thumb-media" loading="lazy" />
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/Logo/Logo_Kota_Bandung.png" alt="Logo Kantor Kecamatan Gedebage"
+                              loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="G" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">IT Support</span>
+                            <span class="block text-xs font-semibold text-navy-muted">Kantor Kecamatan Gedebage</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Juli 2020 – September 2020</span>
+                          <span class="badge-tag font-mono text-[10px]">Praktik Kerja Lapangan (PKL)</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pengalaman Organisasi -->
+          <div class="exp-group">
+            <div class="exp-group-head reveal-el">
+              <div class="icon-box flex h-10 w-10 items-center justify-center">
+                <i class="ph ph-users-three text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-navy">Pengalaman Organisasi</h3>
+                <p class="text-xs text-navy-muted">Keaktifan organisasi dan kepanitiaan.</p>
+              </div>
+            </div>
+
+            <div class="exp-timeline">
+              <div class="exp-rail" aria-hidden="true"></div>
+              <div class="exp-rail-fill" aria-hidden="true"></div>
+              <div class="space-y-4">
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="ubc-wakil-ketua"
+                    aria-label="Lihat detail Wakil Ketua di Uninus Badminton Club">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <span class="exp-placeholder">
+                          <span class="icon-box flex h-10 w-10 items-center justify-center"><i
+                              class="ph ph-image text-lg" aria-hidden="true"></i></span>
+                          <span class="block text-xs font-semibold text-navy">Foto kegiatan</span>
+                          <span class="block font-mono text-[10px] text-navy-muted">Dokumentasi menyusul</span>
+                        </span>
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club" loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="BC" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">Wakil Ketua</span>
+                            <span class="block text-xs font-semibold text-navy-muted">Uninus Badminton Club</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Agustus 2025 - Agustus 2026</span>
+                          <span class="badge-tag font-mono text-[10px]">Organisasi</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="ubc-open-vol-2"
+                    aria-label="Lihat detail Ketua Pelaksana di Uninus Badminton Club">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <img src="img/UBC/UBC OPEN 2/day1.jpg" alt="Foto kegiatan Turnamen UBC Open Vol 2"
+                          class="exp-thumb-media" loading="lazy" />
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club" loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="BC" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">Ketua Pelaksana</span>
+                            <span class="block text-xs font-semibold text-navy-muted">Uninus Badminton Club</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Februari 2026</span>
+                          <span class="badge-tag font-mono text-[10px]">Turnamen UBC Open Vol 2 · Bandung Raya</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="ubc-open-vol-1"
+                    aria-label="Lihat detail Divisi Liaison Officer di Uninus Badminton Club">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <img src="img/UBC/UBC OPEN 1/FotoBersama2.jpg" alt="Foto kegiatan turnamen UBC Open Vol 1"
+                          class="exp-thumb-media" loading="lazy" />
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club" loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="BC" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">Divisi Liaison Officer (LO)</span>
+                            <span class="block text-xs font-semibold text-navy-muted">Uninus Badminton Club</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Maret 2024</span>
+                          <span class="badge-tag font-mono text-[10px]">Turnamen UBC Open Vol 1</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // PROYEK (With Preview Thumbnail Images + Search + Category Filter + Modal) -->
+    <section id="proyek" class="section-divider border-b py-20 sm:py-24">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div>
+            <div class="section-pill">
+              <span class="section-pill-dot" aria-hidden="true"></span>
+              <span>03 // Proyek</span>
+            </div>
+            <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+              Proyek Pilihan
+            </h2>
+            <p class="mt-2 max-w-xl text-sm text-navy-muted sm:text-base">
+              Kumpulan proyek yang pernah saya kerjakan.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="project-grid mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Project Card 1 -->
+          <div class="project-slide h-full">
+            <article class="editorial-card flex h-full flex-col justify-between overflow-hidden">
+              <div>
+                <div class="relative aspect-video w-full overflow-hidden border-b border-[#181F39]/15 bg-[#181F39]"
+                  data-gallery>
+                  <div class="proj-bg" aria-hidden="true"></div>
+                  <img src="img/Web Sistem Manajemen Inventory/Login.png"
+                    alt="Screenshot Website Sistem Manajemen Inventory - Halaman Login"
+                    class="proj-img is-active h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web Sistem Manajemen Inventory/gudang.png"
+                    alt="Screenshot Website Sistem Manajemen Inventory - Halaman Gudang"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web Sistem Manajemen Inventory/produksi.png"
+                    alt="Screenshot Website Sistem Manajemen Inventory - Halaman Produksi"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <div class="proj-gallery-nav">
+                    <button type="button" class="proj-gallery-btn" data-gallery-prev
+                      aria-label="Foto proyek sebelumnya">
+                      <i class="ph ph-caret-left" aria-hidden="true"></i>
+                    </button>
+                    <span class="proj-gallery-count" data-gallery-count>1/3</span>
+                    <button type="button" class="proj-gallery-btn" data-gallery-next
+                      aria-label="Foto proyek berikutnya">
+                      <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <p class="font-mono text-[11px] font-medium text-accent">repo / sistem-inventory-tekstil</p>
+                  <h3 class="mt-2 text-lg font-bold text-navy">Sistem Manajemen Inventory</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-navy-muted">
+                    Sistem manajemen inventori untuk operasional industri tekstil, mencakup manajemen gudang, stok, dan
+                    produksi hingga pelaporan. Dibangun dengan Laravel (Blade) dan MySQL.
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Laravel</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Tailwind CSS</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Alpine.js</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">MySQL</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="section-divider mt-5 flex items-center justify-end border-t p-5 pt-4">
+                <div class="flex items-center gap-2">
+                  <button type="button" class="open-project-detail btn-outline px-3 py-1.5 text-xs"
+                    data-proj="sistem-inventory">Detail</button>
+                  <a href="https://github.com/MRezaPhlv22/Sistem-Manajemen-Inventory-Tekstil" target="_blank"
+                    rel="noopener" class="btn-navy inline-flex items-center gap-1.5 px-3 py-1.5 text-xs"><i
+                      class="ph ph-github-logo text-sm" aria-hidden="true"></i>GitHub Repo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-slide h-full">
+            <article class="editorial-card flex h-full flex-col justify-between overflow-hidden">
+              <div>
+                <div class="relative aspect-video w-full overflow-hidden border-b border-[#181F39]/15 bg-[#181F39]"
+                  data-gallery>
+                  <div class="proj-bg" aria-hidden="true"></div>
+                  <img src="img/Web RTI/halaman-awal-1.png"
+                    alt="Screenshot Website PT Radar Telekomunikasi Indonesia - Halaman Awal"
+                    class="proj-img is-active h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web RTI/halaman-awal-3.png"
+                    alt="Screenshot Website PT Radar Telekomunikasi Indonesia - Halaman Awal"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web RTI/Admin.png" alt="Screenshot Website PT Radar Telekomunikasi Indonesia - Admin"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <div class="proj-gallery-nav">
+                    <button type="button" class="proj-gallery-btn" data-gallery-prev
+                      aria-label="Foto proyek sebelumnya">
+                      <i class="ph ph-caret-left" aria-hidden="true"></i>
+                    </button>
+                    <span class="proj-gallery-count" data-gallery-count>1/3</span>
+                    <button type="button" class="proj-gallery-btn" data-gallery-next
+                      aria-label="Foto proyek berikutnya">
+                      <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <p class="font-mono text-[11px] font-medium text-accent">repo / radtelindo-website-redesign</p>
+                  <h3 class="mt-2 text-lg font-bold text-navy">Website RTI</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-navy-muted">
+                    Redesign website company profile PT Radar Telekomunikasi Indonesia dengan tampilan modern,
+                    responsif, serta fitur backend dan admin untuk pengelolaan konten. Dibangun dengan Laravel 12 (PHP +
+                    Blade + Filament + Livewire).
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Laravel</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Blade</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Bootstrap</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Filament</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="section-divider mt-5 flex items-center justify-end border-t p-5 pt-4">
+                <div class="flex items-center gap-2">
+                  <button type="button" class="open-project-detail btn-outline px-3 py-1.5 text-xs"
+                    data-proj="website-rti">Detail</button>
+                  <a href="https://github.com/MRezaPhlv22/radtelindo-website-redesign" target="_blank" rel="noopener"
+                    class="btn-navy inline-flex items-center gap-1.5 px-3 py-1.5 text-xs"><i
+                      class="ph ph-github-logo text-sm" aria-hidden="true"></i>GitHub Repo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-slide h-full">
+            <article class="editorial-card flex h-full flex-col justify-between overflow-hidden">
+              <div>
+                <div class="relative aspect-video w-full overflow-hidden border-b border-[#181F39]/15 bg-[#181F39]"
+                  data-gallery>
+                  <div class="proj-bg" aria-hidden="true"></div>
+                  <img src="img/Web Desa Lembang/Halaman-awal.png" alt="Screenshot Website Desa Lembang - Halaman Awal"
+                    class="proj-img is-active h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web Desa Lembang/admin.png" alt="Screenshot Website Desa Lembang - Admin"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web Desa Lembang/Halaman-awal-Profil.png"
+                    alt="Screenshot Website Desa Lembang - Halaman Profil" class="proj-img h-full w-full object-contain"
+                    loading="lazy" />
+                  <div class="proj-gallery-nav">
+                    <button type="button" class="proj-gallery-btn" data-gallery-prev
+                      aria-label="Foto proyek sebelumnya">
+                      <i class="ph ph-caret-left" aria-hidden="true"></i>
+                    </button>
+                    <span class="proj-gallery-count" data-gallery-count>1/3</span>
+                    <button type="button" class="proj-gallery-btn" data-gallery-next
+                      aria-label="Foto proyek berikutnya">
+                      <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <p class="font-mono text-[11px] font-medium text-accent">repo / proker-kkn-website-desa</p>
+                  <h3 class="mt-2 text-lg font-bold text-navy">Proker KKN Website Desa</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-navy-muted">
+                    Website profil desa dan UMKM dengan dashboard admin, beranda, profil desa, struktur pemerintahan,
+                    galeri, serta pengelolaan UMKM dan produk. Dibangun dengan Laravel 12 (Blade + Bootstrap + Breeze).
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Laravel</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Bootstrap</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Tailwind CSS</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Alpine.js</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="section-divider mt-5 flex items-center justify-end border-t p-5 pt-4">
+                <div class="flex items-center gap-2">
+                  <button type="button" class="open-project-detail btn-outline px-3 py-1.5 text-xs"
+                    data-proj="desa-lembang">Detail</button>
+                  <a href="https://github.com/MRezaPhlv22/Proker-KKN-Website-Desa-" target="_blank" rel="noopener"
+                    class="btn-navy inline-flex items-center gap-1.5 px-3 py-1.5 text-xs"><i
+                      class="ph ph-github-logo text-sm" aria-hidden="true"></i>GitHub Repo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="project-slide h-full">
+            <article class="editorial-card flex h-full flex-col justify-between overflow-hidden">
+              <div>
+                <div class="relative aspect-video w-full overflow-hidden border-b border-[#181F39]/15 bg-[#181F39]"
+                  data-gallery>
+                  <div class="proj-bg" aria-hidden="true"></div>
+                  <img src="img/Web MIBAQU/tampilanawal.png" alt="Screenshot Website MI Bani Quraesin - Halaman Awal"
+                    class="proj-img is-active h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web MIBAQU/Tentang.png" alt="Screenshot Website MI Bani Quraesin - Halaman Tentang"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <img src="img/Web MIBAQU/galeri.png" alt="Screenshot Website MI Bani Quraesin - Halaman Galeri"
+                    class="proj-img h-full w-full object-contain" loading="lazy" />
+                  <div class="proj-gallery-nav">
+                    <button type="button" class="proj-gallery-btn" data-gallery-prev
+                      aria-label="Foto proyek sebelumnya">
+                      <i class="ph ph-caret-left" aria-hidden="true"></i>
+                    </button>
+                    <span class="proj-gallery-count" data-gallery-count>1/3</span>
+                    <button type="button" class="proj-gallery-btn" data-gallery-next
+                      aria-label="Foto proyek berikutnya">
+                      <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <p class="font-mono text-[11px] font-medium text-accent">repo / web-mi-bani-quraesin</p>
+                  <h3 class="mt-2 text-lg font-bold text-navy">Website MI Bani Quraesin</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-navy-muted">
+                    Website sekolah statis dengan 7 halaman yaitu beranda, tentang, program, prestasi, pendaftaran, galeri,
+                    dan kontak. Dibangun dengan HTML, Tailwind CSS 4, dan Alpine.js.
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">HTML</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Tailwind CSS</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">Alpine.js</span>
+                    <span class="badge-tag font-mono text-[10px] px-2.5 py-1">AOS</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="section-divider mt-5 flex flex-wrap items-center justify-end border-t p-5 pt-4">
+                <div class="flex flex-wrap items-center justify-end gap-2">
+                  <button type="button" class="open-project-detail btn-outline px-3 py-1.5 text-xs"
+                    data-proj="mibaqu">Detail</button>
+                  <a href="https://mibaniquraesin.netlify.app/" target="_blank" rel="noopener"
+                    class="btn-outline inline-flex items-center gap-1.5 px-3 py-1.5 text-xs"><i
+                      class="ph ph-arrow-square-out text-sm" aria-hidden="true"></i>Live Demo</a>
+                  <a href="https://github.com/MRezaPhlv22/Web-MI-Bani-Quraesin" target="_blank" rel="noopener"
+                    class="btn-navy inline-flex items-center gap-1.5 px-3 py-1.5 text-xs"><i
+                      class="ph ph-github-logo text-sm" aria-hidden="true"></i>GitHub Repo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // KEAHLIAN -->
+    <section id="keahlian" class="section-divider border-b py-20 sm:py-24">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div>
+            <div class="section-pill">
+              <span class="section-pill-dot" aria-hidden="true"></span>
+              <span>04 // Keahlian</span>
+            </div>
+            <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+              Keahlian Teknis
+            </h2>
+            <p class="mt-2 max-w-xl text-sm text-navy-muted sm:text-base">
+              Daftar kompetensi teknis yang saya kuasai dalam pengembangan aplikasi web, pemeliharaan sistem IT,
+              hingga operasional perangkat lunak perkantoran.
+            </p>
+          </div>
+
+          <div role="tablist" aria-label="Kategori keahlian" class="tab-shell inline-flex p-1">
+            <button type="button" role="tab" id="tab-all" aria-selected="true"
+              class="skill-tab is-active min-h-[38px] px-3.5 py-1.5 text-[13px] font-medium">
+              Semua
+            </button>
+            <button type="button" role="tab" id="tab-webdev" aria-selected="false"
+              class="skill-tab min-h-[38px] px-3.5 py-1.5 text-[13px] font-medium">
+              Web Development
+            </button>
+            <button type="button" role="tab" id="tab-itsupport" aria-selected="false"
+              class="skill-tab min-h-[38px] px-3.5 py-1.5 text-[13px] font-medium">
+              IT Support
+            </button>
+            <button type="button" role="tab" id="tab-sysanalysis" aria-selected="false"
+              class="skill-tab min-h-[38px] px-3.5 py-1.5 text-[13px] font-medium">
+              Analisis Sistem
+            </button>
+            <button type="button" role="tab" id="tab-office" aria-selected="false"
+              class="skill-tab min-h-[38px] px-3.5 py-1.5 text-[13px] font-medium">
+              Office
+            </button>
+          </div>
+        </div>
+
+        <div id="skill-grid" role="tabpanel" aria-labelledby="tab-all" class="mt-8">
+          <div class="skill-grid grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-html text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">HTML5 & CSS3</p>
+                <p class="font-mono text-[11px] text-navy-muted">Frontend</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-paint-brush text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Tailwind CSS</p>
+                <p class="font-mono text-[11px] text-navy-muted">UI Framework</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-paint-brush text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Bootstrap CSS</p>
+                <p class="font-mono text-[11px] text-navy-muted">UI Framework</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i class="ph ph-file-js text-lg"
+                  aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">JavaScript (ES6+)</p>
+                <p class="font-mono text-[11px] text-navy-muted">Logic & DOM</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-code text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">PHP</p>
+                <p class="font-mono text-[11px] text-navy-muted">Backend</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-py text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Python</p>
+                <p class="font-mono text-[11px] text-navy-muted">Backend / Scripting</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-terminal-window text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Laravel</p>
+                <p class="font-mono text-[11px] text-navy-muted">Web Framework</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-database text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">SQL / MySQL</p>
+                <p class="font-mono text-[11px] text-navy-muted">Database</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-plugs-connected text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">RESTful API</p>
+                <p class="font-mono text-[11px] text-navy-muted">Integration</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="webdev">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-git-branch text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Git, GitHub & QA</p>
+                <p class="font-mono text-[11px] text-navy-muted">Workflow</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="sysanalysis">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-tree-structure text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">UML (Use Case, Class, Sequence)</p>
+                <p class="font-mono text-[11px] text-navy-muted">Modelling</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="sysanalysis">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-database text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">ERD (Entity Relationship Diagram)</p>
+                <p class="font-mono text-[11px] text-navy-muted">Database Design</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="sysanalysis">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-intersect text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Draw.io</p>
+                <p class="font-mono text-[11px] text-navy-muted">Visual Design</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-desktop-tower text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Troubleshooting Hardware & Software</p>
+                <p class="font-mono text-[11px] text-navy-muted">PC & Laptop</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-hard-drives text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Windows & Linux OS</p>
+                <p class="font-mono text-[11px] text-navy-muted">Instalasi & Setup</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-wifi-high text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Jaringan LAN & Wi-Fi</p>
+                <p class="font-mono text-[11px] text-navy-muted">Konektivitas</p>
+              </div>
+            </div>
+            <!-- <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i class="ph ph-printer text-lg"
+                  aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Perangkat Kantor</p>
+                <p class="font-mono text-[11px] text-navy-muted">Printer & Sharing</p>
+              </div>
+            </div> -->
+            <!-- <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-cloud-arrow-up text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Backup & Recovery</p>
+                <p class="font-mono text-[11px] text-navy-muted">Data Safety</p>
+              </div>
+            </div> -->
+            <div class="ext-tile flex items-center gap-3" data-category="itsupport">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i class="ph ph-headset text-lg"
+                  aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Helpdesk & Remote</p>
+                <p class="font-mono text-[11px] text-navy-muted">User Support</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="office">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-text text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Microsoft Word</p>
+                <p class="font-mono text-[11px] text-navy-muted">Dokumen</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="office">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-csv text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Microsoft Excel</p>
+                <p class="font-mono text-[11px] text-navy-muted">SUM, AVERAGE, COUNT, MIN, MAX, VLOOKUP/HLOOKUP, SUMIF/COUNTIF</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="office">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-presentation text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Microsoft PowerPoint</p>
+                <p class="font-mono text-[11px] text-navy-muted">Presentasi</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="office">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-text text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Google Docs</p>
+                <p class="font-mono text-[11px] text-navy-muted">Dokumen Cloud</p>
+              </div>
+            </div>
+            <div class="ext-tile flex items-center gap-3" data-category="office">
+              <div class="icon-box flex h-10 w-10 shrink-0 items-center justify-center"><i
+                  class="ph ph-file-csv text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="text-sm font-bold text-navy">Google Sheets</p>
+                <p class="font-mono text-[11px] text-navy-muted">Spreadsheet Cloud</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="skill-empty" class="editorial-card mt-6 hidden p-6 text-center">
+          <p class="text-sm text-navy-muted">Tidak ada keahlian yang cocok dengan kata kunci tersebut.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 // KONTAK (Direct Contact Cards) -->
+    <section id="kontak" class="py-20 sm:py-24">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <div>
+          <div class="section-pill">
+            <span class="section-pill-dot" aria-hidden="true"></span>
+            <span>05 // Kontak</span>
+          </div>
+          <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
+            Informasi Kontak
+          </h2>
+          <p class="mt-2 max-w-2xl text-sm text-navy-muted sm:text-base">
+            Hubungi saya secara langsung melalui Email atau WhatsApp untuk diskusi proyek, kolaborasi, maupun peluang
+            karir.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <article class="editorial-card flex flex-col justify-between p-6 sm:p-7">
+            <div>
+              <div class="flex items-start gap-4">
+                <div class="icon-box flex h-12 w-12 shrink-0 items-center justify-center">
+                  <i class="ph ph-envelope-simple text-xl" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Alamat Email</p>
+                  <p id="contact-email-text" class="mt-1 text-lg font-bold text-navy sm:text-xl">
+                    muhamadrezap22@gmail.com</p>
+                </div>
+              </div>
+              <p class="mt-4 text-sm leading-relaxed text-navy-muted">
+                Tersedia untuk korespondensi kerja, penawaran proyek pengembangan web, dan kerja sama teknis.
+              </p>
+            </div>
+            <div class="section-divider mt-6 flex flex-wrap items-center gap-3 border-t pt-5">
+              <a href="mailto:muhamadrezap22@gmail.com"
+                class="btn-navy inline-flex min-h-[42px] items-center gap-2 px-4 py-2 text-[13px]">
+                <i class="ph ph-envelope text-base text-[#FD5B35]" aria-hidden="true"></i>
+                <span>Kirim Email</span>
+              </a>
+              <button type="button"
+                class="copy-btn btn-outline inline-flex min-h-[42px] items-center gap-2 px-4 py-2 text-[13px]"
+                data-copy-target="#contact-email-text" data-default-label="Salin Email">
+                <i class="ph ph-copy text-base" aria-hidden="true"></i>
+                <span>Salin Email</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="editorial-card flex flex-col justify-between p-6 sm:p-7">
+            <div>
+              <div class="flex items-start gap-4">
+                <div class="icon-box flex h-12 w-12 shrink-0 items-center justify-center">
+                  <i class="ph ph-whatsapp-logo text-xl" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Nomor Telepon / WhatsApp</p>
+                  <p id="contact-wa-text" class="mt-1 font-mono text-lg font-bold text-navy sm:text-xl">0857-4577-6437
+                  </p>
+                </div>
+              </div>
+              <p class="mt-4 text-sm leading-relaxed text-navy-muted">
+                Komunikasi cepat via WhatsApp untuk diskusi kebutuhan proyek, rekrutmen, maupun dukungan IT.
+              </p>
+            </div>
+            <div class="section-divider mt-6 flex flex-wrap items-center gap-3 border-t pt-5">
+              <a href="https://wa.me/6285745776437" target="_blank" rel="noopener"
+                class="btn-navy inline-flex min-h-[42px] items-center gap-2 px-4 py-2 text-[13px]">
+                <i class="ph ph-chat-circle-dots text-base text-[#FD5B35]" aria-hidden="true"></i>
+                <span>Chat WhatsApp</span>
+              </a>
+              <button type="button"
+                class="copy-btn btn-outline inline-flex min-h-[42px] items-center gap-2 px-4 py-2 text-[13px]"
+                data-copy-target="#contact-wa-text" data-default-label="Salin Nomor">
+                <i class="ph ph-copy text-base" aria-hidden="true"></i>
+                <span>Salin Nomor</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          <div class="editorial-card flex items-center gap-4 p-5">
+            <div class="icon-box flex h-11 w-11 shrink-0 items-center justify-center"><i class="ph ph-map-pin text-lg"
+                aria-hidden="true"></i></div>
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Domisili</p>
+              <p class="mt-0.5 text-sm font-bold text-navy">Bandung, Jawa Barat, ID</p>
+            </div>
+          </div>
+
+          <a href="https://github.com/MRezaPhlv22" target="_blank" rel="noopener"
+            class="editorial-card flex items-center justify-between gap-4 p-5">
+            <div class="flex items-center gap-4">
+              <div class="icon-box flex h-11 w-11 shrink-0 items-center justify-center"><i
+                  class="ph ph-github-logo text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">GitHub</p>
+                <p class="mt-0.5 text-sm font-bold text-navy">MRezaPhlv22</p>
+              </div>
+            </div>
+            <i class="ph ph-arrow-up-right text-base text-accent" aria-hidden="true"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/muhamad-reza-pahlevi-b92114237/" target="_blank" rel="noopener"
+            class="editorial-card flex items-center justify-between gap-4 p-5">
+            <div class="flex items-center gap-4">
+              <div class="icon-box flex h-11 w-11 shrink-0 items-center justify-center"><i
+                  class="ph ph-linkedin-logo text-lg" aria-hidden="true"></i></div>
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">LinkedIn</p>
+                <p class="mt-0.5 text-sm font-bold text-navy">Muhamad Reza Pahlevi</p>
+              </div>
+            </div>
+            <i class="ph ph-arrow-up-right text-base text-accent" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section-divider relative z-10 border-t py-8">
+    <div
+      class="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-4 px-4 font-mono text-xs text-navy-muted sm:flex-row sm:px-6 lg:px-8">
+      <p>&copy; <span id="current-year"></span> Muhamad Reza Pahlevi <span class="mx-1">|</span> Fresh Graduate S1
+        Teknik Informatika <span class="mx-1"></span>
+        <a href="#beranda" class="nav-link inline-flex min-h-[44px] items-center gap-1.5 font-mono text-xs">
+          <span>Kembali ke atas</span>
+          <i class="ph ph-arrow-up text-sm text-accent" aria-hidden="true"></i>
+        </a>
+    </div>
+  </footer>
+
+  <template id="proj-sistem-inventory">
+    <div class="exp-cover exp-cover-contain media-frame overflow-hidden rounded-2xl">
+      <img src="img/Web Sistem Manajemen Inventory/Login.png" alt="Halaman login Sistem Manajemen Inventory" />
+    </div>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-accent">sistem-inventory-tekstil</p>
+      <h3 class="mt-1 text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Sistem Manajemen Inventory</h3>
+      <p class="mt-1 text-sm font-semibold text-navy-muted">Laravel 12 · peran admin, gudang, produksi, owner</p>
+    </div>
+
+    <p class="mt-4 text-sm leading-relaxed text-navy-muted sm:text-base">
+      Sistem inventory tekstil berbasis web untuk mengelola bahan baku, proses produksi, dan barang jadi dalam satu
+      alur. Setiap pergerakan stok tercatat dengan nomor dokumen otomatis dan dapat ditelusuri lewat laporan PDF.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge-tag font-mono text-[11px]">Laravel 12</span>
+      <span class="badge-tag font-mono text-[11px]">Blade</span>
+      <span class="badge-tag font-mono text-[11px]">Tailwind CSS</span>
+      <span class="badge-tag font-mono text-[11px]">Alpine.js</span>
+      <span class="badge-tag font-mono text-[11px]">Chart.js</span>
+      <span class="badge-tag font-mono text-[11px]">MySQL</span>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Fitur Utama</p>
+      <ul class="mt-3 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Master data
+            dan manajemen pengguna dengan hak akses berbasis middleware role (admin, gudang, produksi, owner).</span>
+        </li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Penerimaan
+            bahan baku dan serah terima dua arah antar bagian.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Batch
+            produksi, mutasi stok, serta stock opname dengan alur approval.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Nomor
+            dokumen otomatis, notifikasi, dan laporan PDF (dompdf).</span></li>
+      </ul>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href="https://github.com/MRezaPhlv22/Sistem-Manajemen-Inventory-Tekstil" target="_blank" rel="noopener"
+        class="btn-navy inline-flex items-center gap-1.5 px-4 py-2 text-xs"><i class="ph ph-github-logo text-sm"
+          aria-hidden="true"></i>GitHub Repo</a>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Screenshot</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/Web Sistem Manajemen Inventory/Login.png"
+          data-caption="Halaman login">
+          <img src="img/Web Sistem Manajemen Inventory/Login.png" alt="Halaman login" loading="lazy" />
+          <span class="exp-tile-tag">Login</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web Sistem Manajemen Inventory/gudang.png"
+          data-caption="Dashboard gudang">
+          <img src="img/Web Sistem Manajemen Inventory/gudang.png" alt="Dashboard gudang" loading="lazy" />
+          <span class="exp-tile-tag">Gudang</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web Sistem Manajemen Inventory/produksi.png"
+          data-caption="Modul produksi">
+          <img src="img/Web Sistem Manajemen Inventory/produksi.png" alt="Modul produksi" loading="lazy" />
+          <span class="exp-tile-tag">Produksi</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="proj-website-rti">
+    <div class="exp-cover exp-cover-contain media-frame overflow-hidden rounded-2xl">
+      <img src="img/Web RTI/halaman-awal-1.png" alt="Halaman awal website PT Radar Telekomunikasi Indonesia" />
+    </div>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-accent">radtelindo-website-redesign</p>
+      <h3 class="mt-1 text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Website RTI</h3>
+      <p class="mt-1 text-sm font-semibold text-navy-muted">Laravel 12 · Filament 4 admin panel</p>
+    </div>
+
+    <p class="mt-4 text-sm leading-relaxed text-navy-muted sm:text-base">
+      Redesign website company profile PT Radar Telekomunikasi Indonesia: tampilan modern dan responsif, sekaligus panel
+      admin untuk mengelola seluruh konten tanpa menyentuh kode.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge-tag font-mono text-[11px]">Laravel 12</span>
+      <span class="badge-tag font-mono text-[11px]">PHP 8.2</span>
+      <span class="badge-tag font-mono text-[11px]">Blade</span>
+      <span class="badge-tag font-mono text-[11px]">Bootstrap 5</span>
+      <span class="badge-tag font-mono text-[11px]">Filament 4</span>
+      <span class="badge-tag font-mono text-[11px]">Livewire</span>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Fitur Utama</p>
+      <ul class="mt-3 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Halaman
+            publik: Home, About, Products, Services, Partners, dan Gallery.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Form kontak
+            yang tersimpan otomatis ke inbox admin.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>CMS 15
+            modul: produk, layanan, partner, galeri, FAQ, sertifikasi, visi-misi, milestone, inbox, dan pengguna.</span>
+        </li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Dashboard
+            admin dengan kartu statistik dan pesan terbaru; autentikasi Filament lengkap dengan verifikasi email.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href="https://github.com/MRezaPhlv22/radtelindo-website-redesign" target="_blank" rel="noopener"
+        class="btn-navy inline-flex items-center gap-1.5 px-4 py-2 text-xs"><i class="ph ph-github-logo text-sm"
+          aria-hidden="true"></i>GitHub Repo</a>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Screenshot</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/Web RTI/halaman-awal-1.png" data-caption="Halaman awal">
+          <img src="img/Web RTI/halaman-awal-1.png" alt="Halaman awal" loading="lazy" />
+          <span class="exp-tile-tag">Beranda</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web RTI/halaman-awal-3.png"
+          data-caption="Section lanjutan beranda">
+          <img src="img/Web RTI/halaman-awal-3.png" alt="Section lanjutan beranda" loading="lazy" />
+          <span class="exp-tile-tag">Beranda 2</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web RTI/Admin.png" data-caption="Panel admin Filament">
+          <img src="img/Web RTI/Admin.png" alt="Panel admin Filament" loading="lazy" />
+          <span class="exp-tile-tag">Admin</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="proj-desa-lembang">
+    <div class="exp-cover exp-cover-contain media-frame overflow-hidden rounded-2xl">
+      <img src="img/Web Desa Lembang/Halaman-awal.png" alt="Halaman awal website Desa Lembang" />
+    </div>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-accent">proker-kkn-website-desa</p>
+      <h3 class="mt-1 text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Proker KKN Website Desa</h3>
+      <p class="mt-1 text-sm font-semibold text-navy-muted">Laravel 12 · dashboard admin</p>
+    </div>
+
+    <p class="mt-4 text-sm leading-relaxed text-navy-muted sm:text-base">
+      Website profil desa sekaligus katalog UMKM, dibuat sebagai program kerja KKN. Warga bisa melihat profil desa,
+      struktur pemerintahan, dan produk UMKM; pengelola desa memperbarui semuanya lewat dashboard admin.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge-tag font-mono text-[11px]">Laravel 12</span>
+      <span class="badge-tag font-mono text-[11px]">PHP 8.2</span>
+      <span class="badge-tag font-mono text-[11px]">Blade</span>
+      <span class="badge-tag font-mono text-[11px]">Bootstrap 5</span>
+      <span class="badge-tag font-mono text-[11px]">Breeze</span>
+      <span class="badge-tag font-mono text-[11px]">Alpine.js</span>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Fitur Utama</p>
+      <ul class="mt-3 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Halaman
+            publik: beranda, profil desa, struktur pemerintahan, dan galeri.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Daftar UMKM
+            beserta produk dengan tautan langsung ke WhatsApp penjual.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Dashboard
+            admin untuk mengelola UMKM, produk, pemerintahan, galeri, profil desa, dan pengguna.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Autentikasi
+            Laravel Breeze dengan halaman login, register, dan profil akun.</span></li>
+      </ul>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href="https://github.com/MRezaPhlv22/Proker-KKN-Website-Desa-" target="_blank" rel="noopener"
+        class="btn-navy inline-flex items-center gap-1.5 px-4 py-2 text-xs"><i class="ph ph-github-logo text-sm"
+          aria-hidden="true"></i>GitHub Repo</a>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Screenshot</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/Web Desa Lembang/Halaman-awal.png"
+          data-caption="Halaman awal desa">
+          <img src="img/Web Desa Lembang/Halaman-awal.png" alt="Halaman awal desa" loading="lazy" />
+          <span class="exp-tile-tag">Beranda</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web Desa Lembang/admin.png" data-caption="Dashboard admin">
+          <img src="img/Web Desa Lembang/admin.png" alt="Dashboard admin" loading="lazy" />
+          <span class="exp-tile-tag">Admin</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web Desa Lembang/Halaman-awal-Profil.png"
+          data-caption="Halaman profil desa">
+          <img src="img/Web Desa Lembang/Halaman-awal-Profil.png" alt="Halaman profil desa" loading="lazy" />
+          <span class="exp-tile-tag">Profil</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="proj-mibaqu">
+    <div class="exp-cover exp-cover-contain media-frame overflow-hidden rounded-2xl">
+      <img src="img/Web MIBAQU/tampilanawal.png" alt="Halaman awal website MI Bani Quraesin" />
+    </div>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-accent">web-mi-bani-quraesin</p>
+      <h3 class="mt-1 text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Website MI Bani Quraesin</h3>
+      <p class="mt-1 text-sm font-semibold text-navy-muted">HTML statis · 7 halaman · Netlify</p>
+    </div>
+
+    <p class="mt-4 text-sm leading-relaxed text-navy-muted sm:text-base">
+      Website sekolah dengan 7 halaman statis: beranda, tentang, program, prestasi, pendaftaran, galeri, dan kontak.
+      Dirancang ringan tanpa backend, dengan konten prestasi yang bisa dicari dan difilter langsung di browser.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge-tag font-mono text-[11px]">HTML</span>
+      <span class="badge-tag font-mono text-[11px]">Tailwind CSS 4</span>
+      <span class="badge-tag font-mono text-[11px]">Alpine.js</span>
+      <span class="badge-tag font-mono text-[11px]">AOS</span>
+      <span class="badge-tag font-mono text-[11px]">Netlify</span>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Fitur Utama</p>
+      <ul class="mt-3 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Tujuh
+            halaman lengkap dengan navigasi konsisten dan animasi AOS.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Tabel
+            prestasi dengan pencarian, filter, dan pagination.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Galeri foto
+            dan pengalih tema terang/gelap.</span></li>
+        <li class="flex gap-2.5"><span
+            class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Integrasi
+            tautan WhatsApp dan Google Maps, dideploy lewat Netlify.</span></li>
+      </ul>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href="https://github.com/MRezaPhlv22/Web-MI-Bani-Quraesin" target="_blank" rel="noopener"
+        class="btn-navy inline-flex items-center gap-1.5 px-4 py-2 text-xs"><i class="ph ph-github-logo text-sm"
+          aria-hidden="true"></i>GitHub Repo</a>
+      <a href="https://mibaniquraesin.netlify.app/" target="_blank" rel="noopener"
+        class="btn-outline inline-flex items-center gap-1.5 px-4 py-2 text-xs"><i class="ph ph-arrow-square-out text-sm"
+          aria-hidden="true"></i>Live Demo</a>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Screenshot</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/Web MIBAQU/tampilanawal.png" data-caption="Halaman awal">
+          <img src="img/Web MIBAQU/tampilanawal.png" alt="Halaman awal" loading="lazy" />
+          <span class="exp-tile-tag">Beranda</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web MIBAQU/Tentang.png" data-caption="Halaman tentang">
+          <img src="img/Web MIBAQU/Tentang.png" alt="Halaman tentang" loading="lazy" />
+          <span class="exp-tile-tag">Tentang</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Web MIBAQU/galeri.png" data-caption="Halaman galeri">
+          <img src="img/Web MIBAQU/galeri.png" alt="Halaman galeri" loading="lazy" />
+          <span class="exp-tile-tag">Galeri</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <!-- ===================================================================
+       Konten detail pengalaman (dipakai #exp-panel)
+       Satu <template> per pengalaman. id = "exp-<slug>".
+       =================================================================== -->
+
+  <template id="exp-radar-telekomunikasi">
+    <div class="exp-cover media-frame overflow-hidden rounded-2xl">
+      <img src="img/Magang RTI/FotoBersama2(pegang hasil web).jpg"
+        alt="Foto kegiatan magang di PT Radar Telekomunikasi Indonesia" />
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/Logo/logo_rti.png" alt="Logo PT Radar Telekomunikasi Indonesia"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'RT'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Web Developer</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">PT Radar Telekomunikasi Indonesia</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Oktober 2025 – Januari 2026</span>
+          <span class="badge-tag font-mono text-[11px]">Magang</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Merancang dan
+          meremajakan tampilan serta struktur website company profile perusahaan agar lebih modern, responsif, dan
+          user-friendly menggunakan HTML, CSS, Bootstrap, dan JavaScript.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Berkolaborasi
+          dengan tim software dalam menganalisis kebutuhan sistem serta mengembangkan dan mengintegrasikan fitur
+          pendukung pada sisi backend dan manajemen database menggunakan PHP, Laravel, dan MySQL.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Memberikan
+          dukungan operasional IT Support harian: instalasi ulang dan konfigurasi sistem operasi Windows serta Linux,
+          pemeliharaan jaringan lokal, troubleshooting hardware dan software.</span></li>
+    </ul>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tools &amp; Teknologi</p>
+      <div class="mt-2 flex flex-wrap gap-2">
+        <span class="badge-tag font-mono text-xs">HTML</span>
+        <span class="badge-tag font-mono text-xs">CSS</span>
+        <span class="badge-tag font-mono text-xs">Bootstrap</span>
+        <span class="badge-tag font-mono text-xs">JavaScript</span>
+        <span class="badge-tag font-mono text-xs">PHP</span>
+        <span class="badge-tag font-mono text-xs">Laravel</span>
+        <span class="badge-tag font-mono text-xs">MySQL</span>
+      </div>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Instansi</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">PT Radar Telekomunikasi Indonesia (RTI)
+        adalah perusahaan industri pertahanan yang terdaftar di Kementerian Pertahanan dan bersertifikat ISO 9001:2015,
+        didirikan 5 Februari 2016 di Bandung. RTI memproduksi radar pertahanan dan pengawasan, LPI radar, coastal radar,
+        air defense radar, weapon-locating radar, Man Portable Surveillance Radar (MPSR), serta solusi telekomunikasi
+        dan elektronika ber-TKDN tinggi. Produknya dipakai institusi pemerintah dan TNI, dengan kerja sama bersama
+        Kemhan, Pussenarhanud, TNI AD/AL/AU, Marinir, Kopassus, Kopasgat, BRIN, BMKG, LEN, PT INTI, serta perguruan
+        tinggi seperti ITB, ITS, UI, UGM, Telkom University, dan UNINUS.</p>
+      <p class="mt-2 flex items-start gap-2 text-xs text-navy-muted sm:text-sm">
+        <i class="ph ph-map-pin mt-0.5 text-sm text-accent" aria-hidden="true"></i>
+        <span>Jl. Kawaluyaan Indah XIV No. 12, Buahbatu, Kota Bandung, Jawa Barat 40286</span>
+      </p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/sertif-depan.jpeg"
+          data-caption="Sertifikat magang">
+          <img src="img/Magang RTI/sertif-depan.jpeg" alt="Sertifikat magang halaman depan" loading="lazy" />
+          <span class="exp-tile-tag">Sertifikat magang</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/sertif-belakang.jpg"
+          data-caption="Sertifikat magang — lembar penilaian">
+          <img src="img/Magang RTI/sertif-belakang.jpg" alt="Sertifikat magang lembar penilaian" loading="lazy" />
+          <span class="exp-tile-tag">Sertifikat magang</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/kantorRTI.jpg"
+          data-caption="Kantor PT Radar Telekomunikasi Indonesia">
+          <img src="img/Magang RTI/kantorRTI.jpg" alt="Kantor PT Radar Telekomunikasi Indonesia" loading="lazy" />
+          <span class="exp-tile-tag">Kantor PT Radar Telekomunikasi Indonesia</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/FotoBersama2(pegang hasil web).jpg"
+          data-caption="Foto bersama tim dengan hasil website">
+          <img src="img/Magang RTI/FotoBersama2(pegang hasil web).jpg" alt="Foto bersama tim dengan hasil website"
+            loading="lazy" />
+          <span class="exp-tile-tag">Foto bersama tim</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/FotoBersama3.jpg"
+          data-caption="Foto bersama tim software">
+          <img src="img/Magang RTI/FotoBersama3.jpg" alt="Foto bersama tim software" loading="lazy" />
+          <span class="exp-tile-tag">Foto bersama tim</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/FotoBersama4.jpg"
+          data-caption="Foto bersama tim software">
+          <img src="img/Magang RTI/FotoBersama4.jpg" alt="Foto bersama tim software" loading="lazy" />
+          <span class="exp-tile-tag">Foto bersama tim</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/PresentasiHasilWeb.jpg"
+          data-caption="Presentasi hasil pengembangan website">
+          <img src="img/Magang RTI/PresentasiHasilWeb.jpg" alt="Presentasi hasil pengembangan website" loading="lazy" />
+          <span class="exp-tile-tag">Presentasi hasil website</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/installulang1.jpg"
+          data-caption="Instalasi ulang sistem operasi">
+          <img src="img/Magang RTI/installulang2.jpg" alt="Instalasi ulang sistem operasi" loading="lazy" />
+          <span class="exp-tile-tag">Konfigurasi Perangkat mini PC</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/serverlinux.jpg"
+          data-caption="Konfigurasi server Linux">
+          <img src="img/Magang RTI/serverlinux.jpg" alt="Konfigurasi server Linux" loading="lazy" />
+          <span class="exp-tile-tag">Konfigurasi server Linux</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/minipc.jpg" data-caption="Perangkat mini PC">
+          <img src="img/Magang RTI/minipc.jpg" alt="Perangkat mini PC" loading="lazy" />
+          <span class="exp-tile-tag">Instalasi ulang sistem operasi</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/cc3.jpg" data-caption="Pengecekan Unit">
+          <img src="img/Magang RTI/cc3.jpg" alt="Pengecekan Unit" loading="lazy" />
+          <span class="exp-tile-tag">Pengecekan Unit</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/cc1.jpg" data-caption="Pengecekan Unit">
+          <img src="img/Magang RTI/cc1.jpg" alt="Pengecekan Unit" loading="lazy" />
+          <span class="exp-tile-tag">Pengecekan Unit</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/Magang RTI/cc5.jpg" data-caption="Pengecekan Unit">
+          <img src="img/Magang RTI/cc5.jpg" alt="Pengecekan Unit" loading="lazy" />
+          <span class="exp-tile-tag">Pengecekan Unit</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="exp-kecamatan-gedebage">
+    <div class="exp-cover media-frame overflow-hidden rounded-2xl">
+      <img src="img/PKL Kecamatan Gedebage/Sertifikat PKL M Reza P.jpeg"
+        alt="Sertifikat PKL Kantor Kecamatan Gedebage" />
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/Logo/Logo_Kota_Bandung.png" alt="Logo Kantor Kecamatan Gedebage"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'G'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">IT Support</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">Kantor Kecamatan Gedebage</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Juli 2020 – September 2020</span>
+          <span class="badge-tag font-mono text-[11px]">Praktik Kerja Lapangan (PKL)</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Melakukan
+          pemeliharaan dan perbaikan hardware serta software untuk memastikan operasional komputer kantor berjalan
+          lancar.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Melakukan
+          konfigurasi dan pemeliharaan jaringan di lingkungan kantor.</span></li>
+    </ul>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tools &amp; Teknologi</p>
+      <div class="mt-2 flex flex-wrap gap-2">
+        <span class="badge-tag font-mono text-xs">Hardware</span>
+        <span class="badge-tag font-mono text-xs">Software</span>
+        <span class="badge-tag font-mono text-xs">Jaringan</span>
+        <span class="badge-tag font-mono text-xs">Windows</span>
+      </div>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Instansi</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">Kecamatan Gedebage adalah instansi
+        pemerintahan di wilayah timur Kota Bandung yang membawahi empat kelurahan Rancabolang, Rancanumpang, Cisaranten
+        Kidul, dan Cimincrang. Tugasnya melayani administrasi kependudukan, perizinan, dan pelayanan publik tingkat
+        kecamatan, serta mengoordinasikan kelurahan dan RW dalam penyelenggaraan pemerintahan, pembangunan, dan
+        kemasyarakatan.</p>
+      <p class="mt-2 flex items-start gap-2 text-xs text-navy-muted sm:text-sm">
+        <i class="ph ph-map-pin mt-0.5 text-sm text-accent" aria-hidden="true"></i>
+        <span>Jl. Gedebage Selatan No. 292, Rancabolang, Gedebage, Kota Bandung, Jawa Barat 40295</span>
+      </p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/PKL Kecamatan Gedebage/Sertifikat PKL M Reza P.jpeg"
+          data-caption="Sertifikat PKL — predikat Sangat Baik">
+          <img src="img/PKL Kecamatan Gedebage/Sertifikat PKL M Reza P.jpeg" alt="Sertifikat PKL M Reza P"
+            loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/PKL Kecamatan Gedebage/Pkl2.jpg"
+          data-caption="Konfigurasi perangkat jaringan kantor">
+          <img src="img/PKL Kecamatan Gedebage/Pkl2.jpg" alt="Konfigurasi perangkat jaringan kantor" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/PKL Kecamatan Gedebage/pkl1.jpg"
+          data-caption="Penataan perangkat pada rak server">
+          <img src="img/PKL Kecamatan Gedebage/pkl1.jpg" alt="Penataan perangkat pada rak server" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="exp-ubc-wakil-ketua">
+    <div class="exp-cover exp-cover-empty media-frame overflow-hidden rounded-2xl">
+      <div class="exp-placeholder">
+        <div class="icon-box flex h-12 w-12 items-center justify-center"><i class="ph ph-image text-xl"
+            aria-hidden="true"></i></div>
+        <p class="text-sm font-bold text-navy">Belum ada foto sampul</p>
+        <p class="font-mono text-[11px] text-navy-muted">Foto dokumentasi menyusul</p>
+      </div>
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'UBC'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Wakil Ketua</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">Uninus Badminton Club</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Agustus 2025 – Agustus 2026</span>
+          <span class="badge-tag font-mono text-[11px]">Organisasi</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mendampingi
+          dan membantu Ketua Umum dalam merencanakan, mengarahkan, serta mengawasi seluruh program kerja organisasi
+          selama satu periode kepengurusan.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengoordinasikan
+          seluruh divisi internal agar komunikasi dan alur kerja antar divisi berjalan selaras dan efisien.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Memimpin
+          rapat koordinasi berkala serta mengambil keputusan strategis saat Ketua Umum berhalangan hadir.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengawasi
+          pengelolaan administrasi, keuangan, serta operasional harian organisasi sesuai rencana strategis
+          tahunan.</span></li>
+    </ul>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Instansi</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">Uninus Badminton Club (UBC) adalah unit
+        kegiatan mahasiswa bulu tangkis Universitas Islam Nusantara, Bandung, yang menampung pemain dari tingkat pemula
+        hingga atlet dengan latihan rutin di GOR kampus. Selain pembinaan atlet, UBC menyelenggarakan UBC Open turnamen
+        bulu tangkis pelajar se-Bandung Raya yang pada Vol 2 diikuti 155 siswa dari 55 sekolah.</p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div class="col-span-full media-frame rounded-xl overflow-hidden">
+          <div class="exp-placeholder">
+            <div class="icon-box flex h-12 w-12 items-center justify-center"><i class="ph ph-image text-xl"
+                aria-hidden="true"></i></div>
+            <p class="text-sm font-bold text-navy">Galeri dokumentasi</p>
+            <p class="font-mono text-[11px] text-navy-muted">Foto dokumentasi menyusul</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="exp-ubc-open-vol-2">
+    <div class="exp-cover media-frame overflow-hidden rounded-2xl">
+      <img src="img/UBC/UBC OPEN 2/day1.jpg" alt="Suasana Turnamen UBC Open Vol 2 hari pertama" />
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'UBC'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Ketua Pelaksana</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">Uninus Badminton Club</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Februari 2026</span>
+          <span class="badge-tag font-mono text-[11px]">Turnamen UBC Open Vol 2 · Bandung Raya</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Memimpin dan
+          mengoordinasikan seluruh jajaran panitia dalam perencanaan, persiapan, hingga eksekusi turnamen bulu tangkis
+          tingkat Bandung Raya yang diikuti 155 siswa dari 55 sekolah.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Membangun
+          komunikasi efektif serta berkoordinasi dengan pihak eksternal, peserta, dan jajaran kampus untuk kelancaran
+          acara.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengelola
+          data peserta, menyiapkan dokumen kegiatan, serta menyusun laporan pelaksanaan dan rekapitulasi
+          anggaran.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengarahkan
+          pelaksanaan acara hingga berjalan sukses, lancar, dan sesuai target.</span></li>
+    </ul>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Instansi</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">Uninus Badminton Club (UBC) adalah unit
+        kegiatan mahasiswa bulu tangkis Universitas Islam Nusantara, Bandung, yang menampung pemain dari tingkat pemula
+        hingga atlet dengan latihan rutin di GOR kampus. Selain pembinaan atlet, UBC menyelenggarakan UBC Open turnamen
+        bulu tangkis pelajar se-Bandung Raya yang pada Vol 2 diikuti 155 siswa dari 55 sekolah.</p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day1.jpg"
+          data-caption="Hari pertama UBC Open Vol 2">
+          <img src="img/UBC/UBC OPEN 2/day1.jpg" alt="Hari pertama UBC Open Vol 2" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day2.jpg"
+          data-caption="Pertandingan hari kedua">
+          <img src="img/UBC/UBC OPEN 2/day2.jpg" alt="Pertandingan hari kedua" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day3.jpg"
+          data-caption="Rangkaian pertandingan hari ketiga">
+          <img src="img/UBC/UBC OPEN 2/day3.jpg" alt="Rangkaian pertandingan hari ketiga" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/lastday.jpg"
+          data-caption="Hari terakhir turnamen">
+          <img src="img/UBC/UBC OPEN 2/lastday.jpg" alt="Hari terakhir turnamen" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/Lastdayy.jpg"
+          data-caption="Penutupan dan foto bersama">
+          <img src="img/UBC/UBC OPEN 2/Lastdayy.jpg" alt="Penutupan dan foto bersama" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <template id="exp-ubc-open-vol-1">
+    <div class="exp-cover media-frame overflow-hidden rounded-2xl">
+      <img src="img/UBC/UBC OPEN 1/FotoBersama1.jpg" alt="Foto bersama panitia Turnamen UBC Open Vol 1" />
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/Logo/LOGO_UBC.png" alt="Logo Uninus Badminton Club"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'UBC'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Divisi Liaison Officer (LO)</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">Uninus Badminton Club</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Maret 2024</span>
+          <span class="badge-tag font-mono text-[11px]">Turnamen UBC Open Vol 1</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Menjadi
+          penghubung utama (contact person) antara panitia dengan peserta atau tamu undangan selama alur turnamen
+          berlangsung.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengomunikasikan
+          informasi jadwal pertandingan, tata tertib, dan kebutuhan teknis peserta secara jelas dan efisien.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Menyambut,
+          mendampingi, dan mengarahkan peserta di area pertandingan agar rangkaian acara berjalan tepat waktu.</span>
+      </li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Menangani
+          kendala komunikasi serta memberikan solusi cepat atas kebutuhan peserta selama turnamen.</span></li>
+    </ul>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Instansi</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">Uninus Badminton Club (UBC) adalah unit
+        kegiatan mahasiswa bulu tangkis Universitas Islam Nusantara, Bandung, yang menampung pemain dari tingkat pemula
+        hingga atlet dengan latihan rutin di GOR kampus. Selain pembinaan atlet, UBC menyelenggarakan UBC Open turnamen
+        bulu tangkis pelajar se-Bandung Raya yang pada Vol 2 diikuti 155 siswa dari 55 sekolah.</p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 1/FotoBersama1.jpg"
+          data-caption="Foto bersama panitia UBC Open Vol 1">
+          <img src="img/UBC/UBC OPEN 1/FotoBersama1.jpg" alt="Foto bersama panitia UBC Open Vol 1" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 1/FotoBersama2.jpg"
+          data-caption="Panitia dan peserta turnamen">
+          <img src="img/UBC/UBC OPEN 1/FotoBersama2.jpg" alt="Panitia dan peserta turnamen" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 1/FotoBersama3.jpg"
+          data-caption="Dokumentasi hari pelaksanaan">
+          <img src="img/UBC/UBC OPEN 1/FotoBersama3.jpg" alt="Dokumentasi hari pelaksanaan" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 1/FotoBersama4.jpg"
+          data-caption="Foto bersama di akhir acara">
+          <img src="img/UBC/UBC OPEN 1/FotoBersama4.jpg" alt="Foto bersama di akhir acara" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <!-- Experience Detail Panel (full-screen, #pengalaman/<slug>) -->
+  <div id="exp-panel" class="exp-panel fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true"
+    aria-label="Detail pengalaman">
+    <div class="exp-panel-inner">
+      <div class="sticky top-0 z-10 border-b border-[#181F39]/12 bg-[color:var(--bg-cream)]/95 backdrop-blur">
+        <div class="mx-auto flex max-w-[900px] items-center gap-3 px-4 py-3 sm:px-6">
+          <button id="exp-back" type="button" class="icon-btn inline-flex h-9 items-center gap-1.5 px-3 text-xs"
+            aria-label="Kembali ke daftar pengalaman">
+            <i class="ph ph-arrow-left text-sm" aria-hidden="true"></i>
+            <span>Kembali</span>
+          </button>
+          <span id="exp-slug" class="truncate font-mono text-[11px] text-navy-muted">pengalaman</span>
+          <button id="exp-close" type="button" class="icon-btn ml-auto inline-flex h-9 w-9 items-center justify-center"
+            aria-label="Tutup detail pengalaman">
+            <i class="ph ph-x text-base" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="exp-body" class="mx-auto max-w-[900px] px-4 pb-20 pt-6 sm:px-6"></div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div id="exp-lightbox" class="modal-backdrop fixed inset-0 z-[70] hidden items-center justify-center p-4"
+    role="dialog" aria-modal="true" aria-label="Pratinjau dokumentasi">
+    <button id="lb-close" type="button"
+      class="icon-btn absolute right-4 top-4 z-10 inline-flex h-10 w-10 items-center justify-center"
+      aria-label="Tutup pratinjau">
+      <i class="ph ph-x text-lg" aria-hidden="true"></i>
+    </button>
+    <button id="lb-prev" type="button"
+      class="icon-btn absolute left-3 top-1/2 z-10 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center"
+      aria-label="Dokumentasi sebelumnya">
+      <i class="ph ph-caret-left text-lg" aria-hidden="true"></i>
+    </button>
+    <button id="lb-next" type="button"
+      class="icon-btn absolute right-3 top-1/2 z-10 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center"
+      aria-label="Dokumentasi berikutnya">
+      <i class="ph ph-caret-right text-lg" aria-hidden="true"></i>
+    </button>
+    <figure class="max-h-full max-w-[1000px] text-center">
+      <div id="lb-media" class="overflow-hidden rounded-xl bg-[#0B1120]"></div>
+      <figcaption id="lb-caption" class="mt-3 font-mono text-xs text-[#F2EEE5]"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Online Libraries (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js" defer></script>
+
+  <!-- Main Portfolio Script -->
+  <script src="main.js" defer></script>
+</body>
+
+</html>
