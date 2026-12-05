@@ -747,6 +747,15 @@ html.theme-dark .exp-logo {
     grid-column: 2;
   }
 
+  /* Posisi grid manual (mis. grup organisasi mulai dari kanan: R, L, R) */
+  .exp-row.exp-row-right > .exp-item {
+    grid-column: 2;
+  }
+
+  .exp-row.exp-row-left > .exp-item {
+    grid-column: 1;
+  }
+
   .exp-item .exp-thumb {
     width: 180px;
     aspect-ratio: 16 / 10;
@@ -863,9 +872,40 @@ html.theme-dark .exp-tile {
 .exp-lb-img {
   display: block;
   margin: 0 auto;
-  max-height: 76vh;
-  max-width: 100%;
+  max-height: 95vh;
+  max-width: 95vw;
   border-radius: 12px;
+  cursor: zoom-in;
+  touch-action: none;
+}
+
+#lb-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 0 0 12px 12px;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+#lb-caption.is-visible {
+  opacity: 1;
+}
+
+.exp-lb-img.is-zoomed {
+  cursor: grab;
+}
+
+.exp-lb-img.is-zoomed:active {
+  cursor: grabbing;
 }
 
 .exp-lb-video {

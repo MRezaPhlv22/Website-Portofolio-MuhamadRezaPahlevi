@@ -73,14 +73,15 @@
         <a href="cv/CV-Muhamad-Reza-Pahlevi.pdf" download
           class="btn-outline inline-flex min-h-[36px] items-center justify-center gap-1.5 px-3.5 py-1.5 text-[13px]">
           <i class="ph ph-file-text text-sm text-accent" aria-hidden="true"></i>
-          <span class="hidden sm:inline">Lihat&nbsp;</span><span>CV</span>
+          <span class="hidden sm:inline">Lihat&nbsp;CV</span>
+          <!-- <span>CV</span> -->
         </a>
 
-        <a href="#kontak"
+        <!-- <a href="#kontak"
           class="btn-navy hidden min-h-[36px] items-center justify-center gap-1.5 px-3.5 py-1.5 text-[13px] sm:inline-flex">
           <i class="ph ph-chat-circle-dots text-sm text-[#FD5B35]" aria-hidden="true"></i>
           <span>Kontak</span>
-        </a>
+        </a> -->
 
         <button id="mobile-menu-btn" type="button"
           class="icon-btn inline-flex h-10 w-10 items-center justify-center lg:hidden" aria-label="Buka menu navigasi"
@@ -228,16 +229,16 @@
                 <div class="id-card-face id-card-back">
                   <dl class="space-y-2">
                     <div class="flex items-center justify-between rounded-lg px-3 py-1">
-                      <dt class="text-[10px] id-card-label">Tempat Lahir</dt>
-                      <dd class="text-xs font-medium id-card-value">Bandung</dd>
+                      <dt class="text-[10px] id-card-label">Email</dt>
+                      <dd class="text-[11px] font-medium id-card-value truncate ml-2">muhamadrezap22@gmail.com</dd>
                     </div>
                     <div class="flex items-center justify-between rounded-lg px-3 py-1">
-                      <dt class="text-[10px] id-card-label">Tanggal Lahir</dt>
-                      <dd class="text-xs font-medium id-card-value">22 Oktober 2003</dd>
+                      <dt class="text-[10px] id-card-label">LinkedIn</dt>
+                      <dd class="text-[11px] font-medium id-card-value">mrezapahlevi</dd>
                     </div>
                     <div class="flex items-center justify-between rounded-lg px-3 py-1">
-                      <dt class="text-[10px] id-card-label">Domisili</dt>
-                      <dd class="text-xs font-medium id-card-value">Majalaya, Bandung</dd>
+                      <dt class="text-[10px] id-card-label">GitHub</dt>
+                      <dd class="text-[11px] font-medium id-card-value">MRezaPhlv22</dd>
                     </div>
                     <div
                       class="flex items-center justify-between rounded-lg border border-[#FD5B35]/50 bg-[#FD5B35]/15 px-3 py-1">
@@ -299,6 +300,8 @@
       </div>
     </section>
 
+
+
     <!-- 02 // PENGALAMAN (timeline, data-driven di main.js) -->
     <section id="pengalaman" class="section-divider border-b py-20 sm:py-24">
       <div class="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
@@ -334,7 +337,7 @@
               <div class="space-y-4">
                 <div class="exp-row relative">
                   <span class="exp-node" aria-hidden="true"></span>
-                  <button type="button" class="exp-item editorial-card" data-exp="radar-telekomunikasi"
+                  <button type="button" class="exp-item editorial-card" data-exp="radar-telekomunikasi-indonesia"
                     aria-label="Lihat detail Web Developer di PT Radar Telekomunikasi Indonesia">
                     <span class="exp-card-body">
                       <span class="exp-thumb">
@@ -400,6 +403,57 @@
             </div>
           </div>
 
+          <!-- Pelatihan -->
+          <div class="exp-group">
+            <div class="exp-group-head reveal-el">
+              <div class="icon-box flex h-10 w-10 items-center justify-center">
+                <i class="ph ph-certificate text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-navy">Pelatihan</h3>
+                <p class="text-xs text-navy-muted">Peningkatan kompetensi dan kursus bersertifikat.</p>
+              </div>
+            </div>
+
+            <div class="exp-timeline">
+              <div class="exp-rail" aria-hidden="true"></div>
+              <div class="exp-rail-fill" aria-hidden="true"></div>
+              <div class="space-y-4">
+                <div class="exp-row relative">
+                  <span class="exp-node" aria-hidden="true"></span>
+                  <button type="button" class="exp-item editorial-card" data-exp="lkp-kanira"
+                    aria-label="Lihat detail Pelatihan Operator Komputer Muda di LKP Kanira">
+                    <span class="exp-card-body">
+                      <span class="exp-thumb">
+                        <img src="img/LKP Kanira/FotoBersamaLKPKanira.jpg"
+                          alt="Sertifikat Pelatihan Operator Komputer Muda LKP Kanira" class="exp-thumb-media"
+                          loading="lazy" />
+                      </span>
+                      <span class="exp-content">
+                        <span class="flex items-start gap-3">
+                          <span class="exp-logo">
+                            <img src="img/LKP Kanira/Logo Kanira.jfif" alt="Logo LKP Kanira" loading="lazy"
+                              onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:this.dataset.initials || ''}))"
+                              data-initials="K" />
+                          </span>
+                          <span class="min-w-0">
+                            <span class="block text-base font-bold text-navy">Operator Komputer Muda</span>
+                            <span class="block text-xs font-semibold text-navy-muted">LKP Kanira</span>
+                          </span>
+                        </span>
+                        <span class="flex flex-wrap items-center gap-2">
+                          <span class="badge-tag font-mono text-[10px]">Tahun 2021</span>
+                          <span class="badge-tag font-mono text-[10px]">Microsoft Office</span>
+                        </span>
+                        <span class="exp-cta">Lihat detail <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <!-- Pengalaman Organisasi -->
           <div class="exp-group">
             <div class="exp-group-head reveal-el">
@@ -416,7 +470,7 @@
               <div class="exp-rail" aria-hidden="true"></div>
               <div class="exp-rail-fill" aria-hidden="true"></div>
               <div class="space-y-4">
-                <div class="exp-row relative">
+                <div class="exp-row exp-row-right relative">
                   <span class="exp-node" aria-hidden="true"></span>
                   <button type="button" class="exp-item editorial-card" data-exp="ubc-wakil-ketua"
                     aria-label="Lihat detail Wakil Ketua di Uninus Badminton Club">
@@ -451,7 +505,7 @@
                   </button>
                 </div>
 
-                <div class="exp-row relative">
+                <div class="exp-row exp-row-left relative">
                   <span class="exp-node" aria-hidden="true"></span>
                   <button type="button" class="exp-item editorial-card" data-exp="ubc-open-vol-2"
                     aria-label="Lihat detail Ketua Pelaksana di Uninus Badminton Club">
@@ -482,7 +536,7 @@
                   </button>
                 </div>
 
-                <div class="exp-row relative">
+                <div class="exp-row exp-row-right relative">
                   <span class="exp-node" aria-hidden="true"></span>
                   <button type="button" class="exp-item editorial-card" data-exp="ubc-open-vol-1"
                     aria-label="Lihat detail Divisi Liaison Officer di Uninus Badminton Club">
@@ -1446,7 +1500,7 @@
        Satu <template> per pengalaman. id = "exp-<slug>".
        =================================================================== -->
 
-  <template id="exp-radar-telekomunikasi">
+  <template id="exp-radar-telekomunikasi-indonesia">
     <div class="exp-cover media-frame overflow-hidden rounded-2xl">
       <img src="img/Magang RTI/FotoBersama2(pegang hasil web).jpg"
         alt="Foto kegiatan magang di PT Radar Telekomunikasi Indonesia" />
@@ -1577,6 +1631,82 @@
         <button type="button" class="exp-tile" data-src="img/Magang RTI/cc5.jpg" data-caption="Pengecekan Unit">
           <img src="img/Magang RTI/cc5.jpg" alt="Pengecekan Unit" loading="lazy" />
           <span class="exp-tile-tag">Pengecekan Unit</span>
+        </button>
+      </div>
+    </div>
+  </template>
+
+
+  <template id="exp-lkp-kanira">
+    <div class="exp-cover media-frame overflow-hidden rounded-2xl">
+      <img src="img/LKP Kanira/FotoBersamaLKPKanira.jpg"
+        alt="Sertifikat Pelatihan Operator Komputer Muda LKP Kanira" />
+    </div>
+
+    <div class="mt-6 flex items-start gap-4">
+      <div class="exp-logo exp-logo-lg">
+        <img src="img/LKP Kanira/Logo Kanira.jfif" alt="Logo LKP Kanira"
+          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'exp-logo-initial',textContent:'K'}))" />
+      </div>
+      <div class="min-w-0">
+        <h3 class="text-xl font-extrabold tracking-tight text-navy sm:text-2xl">Operator Komputer Muda</h3>
+        <p class="mt-0.5 text-sm font-semibold text-navy-muted">LKP Kanira</p>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="badge-tag font-mono text-[11px]">Tahun 2021</span>
+          <span class="badge-tag font-mono text-[11px]">Pelatihan &amp; Kursus</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="mt-6 space-y-2.5 text-sm leading-relaxed text-navy-muted sm:text-base">
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mengikuti pelatihan Operator Komputer Muda yang mencakup penguasaan aplikasi perkantoran utama (Microsoft Office Word, Excel, PowerPoint).</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Mempelajari teknik penyusunan dokumen resmi, pembuatan tabel data &amp; formula dasar Excel, serta presentasi yang terstruktur.</span></li>
+      <li class="flex gap-2.5"><span
+          class="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-[color:var(--accent-orange)]"></span><span>Lulus ujian praktikum komputer dan memperoleh Sertifikat Pelatihan resmi dari LKP Kanira pada tahun 2021.</span></li>
+    </ul>
+
+    <div class="mt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Materi &amp; Perangkat</p>
+      <div class="mt-2 flex flex-wrap gap-2">
+        <span class="badge-tag font-mono text-xs">Microsoft Word</span>
+        <span class="badge-tag font-mono text-xs">Microsoft Excel</span>
+        <span class="badge-tag font-mono text-xs">Microsoft PowerPoint</span>
+        <span class="badge-tag font-mono text-xs">Operasional Komputer Dasar</span>
+      </div>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Tentang Lembaga</p>
+      <p class="mt-2 text-sm leading-relaxed text-navy-muted sm:text-base">LKP Kanira (Lembaga Kursus dan Pelatihan Kanira) adalah lembaga pelatihan kerja/kursus komputer terakreditasi yang berfokus pada pengembangan keterampilan terapan seperti komputer perkantoran, desain, dan aplikasi digital untuk menyiapkan tenaga kerja yang siap pakai.</p>
+    </div>
+
+    <div class="section-divider mt-8 border-t pt-6">
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-mono text-[11px] uppercase tracking-wider text-navy-muted">Galeri Dokumentasi</p>
+        <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
+      </div>
+      <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/LKP Kanira/Sertifikat.jpg"
+          data-caption="Sertifikat Pelatihan Operator Komputer Muda — LKP Kanira (2021)">
+          <img src="img/LKP Kanira/Sertifikat.jpg" alt="Sertifikat Pelatihan LKP Kanira" loading="lazy" />
+          <span class="exp-tile-tag">SERTIFIKAT</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/LKP Kanira/FotoBersamaLKPKanira.jpg"
+          data-caption="Foto bersama peserta dan instruktur pelatihan di LKP Kanira">
+          <img src="img/LKP Kanira/FotoBersamaLKPKanira.jpg" alt="Foto bersama pelatihan LKP Kanira" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/LKP Kanira/FotoBersama2.jpg"
+          data-caption="Foto bersama kegiatan pelatihan komputer">
+          <img src="img/LKP Kanira/FotoBersama2.jpg" alt="Foto bersama peserta pelatihan" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/LKP Kanira/FotoBersama3.jpg"
+          data-caption="Suasana kegiatan pelatihan di LKP Kanira">
+          <img src="img/LKP Kanira/FotoBersama3.jpg" alt="Suasana kegiatan pelatihan" loading="lazy" />
+          <span class="exp-tile-tag">FOTO</span>
         </button>
       </div>
     </div>
@@ -1730,9 +1860,10 @@
     </div>
   </template>
 
+  <!-- MODAL - PENGALAMAN UBC OPEN 2 -->
   <template id="exp-ubc-open-vol-2">
     <div class="exp-cover media-frame overflow-hidden rounded-2xl">
-      <img src="img/UBC/UBC OPEN 2/day1.jpg" alt="Suasana Turnamen UBC Open Vol 2 hari pertama" />
+      <img src="img/UBC/UBC OPEN 2/SambutanKetuaPelaksana3.jpg" alt="Suasana Turnamen UBC Open Vol 2 hari pertama" />
     </div>
 
     <div class="mt-6 flex items-start gap-4">
@@ -1782,38 +1913,56 @@
         <span class="exp-gallery-count font-mono text-[11px] text-navy-muted"></span>
       </div>
       <div class="exp-gallery mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/sambutandanlaporanketuplak.jpg"
+        data-caption="Sambutan dan laporan Ketua Pelaksana">
+        <img src="img/UBC/UBC OPEN 2/sambutandanlaporanketuplak.jpg" alt="Sambutan dan laporan Ketua Pelaksana"
+            loading="lazy" />
+          <span class="exp-tile-tag">Sambutan & Laporan Ketua Pelaksana</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/SambutanKetuaPelaksana3.jpg"
+          data-caption="Sambutan Ketua Pelaksana">
+          <img src="img/UBC/UBC OPEN 2/SambutanKetuaPelaksana3.jpg" alt="Sambutan Ketua Pelaksana" loading="lazy" />
+          <span class="exp-tile-tag">Sambutan & Laporan Ketua Pelaksana</span>
+        </button>
+        <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/openingubcopen2.jpg"
+          data-caption="Upacara pembukaan UBC Open Vol 2">
+          <img src="img/UBC/UBC OPEN 2/openingubcopen2.jpg" alt="Upacara pembukaan UBC Open Vol 2" loading="lazy" />
+          <span class="exp-tile-tag">Upacara Pembukaan</span>
+        </button>
         <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day1.jpg"
           data-caption="Hari pertama UBC Open Vol 2">
           <img src="img/UBC/UBC OPEN 2/day1.jpg" alt="Hari pertama UBC Open Vol 2" loading="lazy" />
-          <span class="exp-tile-tag">FOTO</span>
+          <span class="exp-tile-tag">Hari Pertama</span>
         </button>
         <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day2.jpg"
           data-caption="Pertandingan hari kedua">
           <img src="img/UBC/UBC OPEN 2/day2.jpg" alt="Pertandingan hari kedua" loading="lazy" />
-          <span class="exp-tile-tag">FOTO</span>
+          <span class="exp-tile-tag">Hari Kedua</span>
         </button>
         <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/day3.jpg"
           data-caption="Rangkaian pertandingan hari ketiga">
           <img src="img/UBC/UBC OPEN 2/day3.jpg" alt="Rangkaian pertandingan hari ketiga" loading="lazy" />
-          <span class="exp-tile-tag">FOTO</span>
+          <span class="exp-tile-tag">Hari Ketiga</span>
         </button>
         <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/lastday.jpg"
           data-caption="Hari terakhir turnamen">
           <img src="img/UBC/UBC OPEN 2/lastday.jpg" alt="Hari terakhir turnamen" loading="lazy" />
-          <span class="exp-tile-tag">FOTO</span>
+          <span class="exp-tile-tag">Hari Terakhir</span>
         </button>
         <button type="button" class="exp-tile" data-src="img/UBC/UBC OPEN 2/Lastdayy.jpg"
           data-caption="Penutupan dan foto bersama">
           <img src="img/UBC/UBC OPEN 2/Lastdayy.jpg" alt="Penutupan dan foto bersama" loading="lazy" />
-          <span class="exp-tile-tag">FOTO</span>
+          <span class="exp-tile-tag">Hari Terakhir</span>
         </button>
       </div>
     </div>
   </template>
+  <!-- END MODAL - PENGALAMAN UBC OPEN 2 -->
 
+  <!-- MODAL - PENGALAMAN UBC OPEN 1 -->
   <template id="exp-ubc-open-vol-1">
     <div class="exp-cover media-frame overflow-hidden rounded-2xl">
-      <img src="img/UBC/UBC OPEN 1/FotoBersama1.jpg" alt="Foto bersama panitia Turnamen UBC Open Vol 1" />
+      <img src="img/UBC/UBC OPEN 1/FotoBersama2.jpg" alt="Foto bersama panitia Turnamen UBC Open Vol 1" />
     </div>
 
     <div class="mt-6 flex items-start gap-4">
@@ -1885,6 +2034,7 @@
       </div>
     </div>
   </template>
+  <!-- END MODAL - PENGALAMAN UBC OPEN 1 -->
 
   <!-- Experience Detail Panel (full-screen, #pengalaman/<slug>) -->
   <div id="exp-panel" class="exp-panel fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true"
@@ -1910,13 +2060,25 @@
   </div>
 
   <!-- Gallery Lightbox -->
-  <div id="exp-lightbox" class="modal-backdrop fixed inset-0 z-[70] hidden items-center justify-center p-4"
+  <div id="exp-lightbox" class="modal-backdrop fixed inset-0 z-[70] hidden items-center justify-center p-0"
     role="dialog" aria-modal="true" aria-label="Pratinjau dokumentasi">
-    <button id="lb-close" type="button"
-      class="icon-btn absolute right-4 top-4 z-10 inline-flex h-10 w-10 items-center justify-center"
-      aria-label="Tutup pratinjau">
-      <i class="ph ph-x text-lg" aria-hidden="true"></i>
-    </button>
+    <div class="absolute right-4 top-4 z-10 flex items-center gap-2">
+      <button id="lb-zoom-out" type="button"
+        class="icon-btn inline-flex h-10 w-10 items-center justify-center"
+        aria-label="Perkecil foto">
+        <i class="ph ph-minus text-lg" aria-hidden="true"></i>
+      </button>
+      <button id="lb-zoom-in" type="button"
+        class="icon-btn inline-flex h-10 w-10 items-center justify-center"
+        aria-label="Perbesar foto">
+        <i class="ph ph-plus text-lg" aria-hidden="true"></i>
+      </button>
+      <button id="lb-close" type="button"
+        class="icon-btn inline-flex h-10 w-10 items-center justify-center"
+        aria-label="Tutup pratinjau">
+        <i class="ph ph-x text-lg" aria-hidden="true"></i>
+      </button>
+    </div>
     <button id="lb-prev" type="button"
       class="icon-btn absolute left-3 top-1/2 z-10 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center"
       aria-label="Dokumentasi sebelumnya">
@@ -1927,8 +2089,8 @@
       aria-label="Dokumentasi berikutnya">
       <i class="ph ph-caret-right text-lg" aria-hidden="true"></i>
     </button>
-    <figure class="max-h-full max-w-[1000px] text-center">
-      <div id="lb-media" class="overflow-hidden rounded-xl bg-[#0B1120]"></div>
+    <figure class="relative max-h-full w-fit text-center">
+      <div id="lb-media" class="rounded-xl bg-[#0B1120]"></div>
       <figcaption id="lb-caption" class="mt-3 font-mono text-xs text-[#F2EEE5]"></figcaption>
     </figure>
   </div>
