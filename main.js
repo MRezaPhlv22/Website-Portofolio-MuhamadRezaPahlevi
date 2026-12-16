@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'Full Stack Web Developer',
       'IT Support Specialist',
       'Web Developer',
+      'Administrative Staff'
     ];
     let roleIdx = 0;
     let charIdx = roles[0].length;
