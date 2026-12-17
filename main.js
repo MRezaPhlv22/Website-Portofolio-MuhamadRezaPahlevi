@@ -697,6 +697,32 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================================================
+  // 6c. Rough Notation Sketch Accents (IPK circle + Tentang underline)
+  // =========================================================================
+  if (!prefersReducedMotion && typeof RoughNotation !== 'undefined' && typeof RoughNotation.annotate === 'function') {
+    const accents = [
+      { id: 'ipk-value', type: 'circle', color: '#FD5B35', padding: 6, strokeWidth: 2.2 },
+      { id: 'tentang-heading', type: 'underline', color: '#181F39', padding: 5, strokeWidth: 2 },
+    ];
+    accents.forEach(({ id, ...opts }) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const note = RoughNotation.annotate(el, { ...opts, multiline: false, animationDuration: 700 });
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          if (entries[0].isIntersecting) {
+            note.show();
+            io.disconnect();
+          }
+        }, { threshold: 0.6 });
+        io.observe(el);
+      } else {
+        note.show();
+      }
+    });
+  }
+
+  // =========================================================================
   // 7. Project Preview Galleries (auto-advance fade)
   // =========================================================================
   document.querySelectorAll('[data-gallery]').forEach((gallery) => {
