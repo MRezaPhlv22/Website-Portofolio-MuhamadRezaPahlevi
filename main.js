@@ -615,14 +615,67 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const headlineEl = document.getElementById('hero-headline');
     if (headlineEl && typeof SplitType !== 'undefined') {
-      const split = new SplitType(headlineEl, { types: 'words' });
-      gsap.from(split.words, {
+      const split = new SplitType(headlineEl, { types: 'words,chars' });
+      gsap.from(split.chars, {
         y: 24,
         opacity: 0,
         duration: 0.65,
-        stagger: 0.08,
+        stagger: 0.025,
         ease: 'power3.out',
       });
+
+      // Magnetic chars: pull letters toward cursor within radius
+      if (window.matchMedia('(pointer: fine)').matches && split.chars.length) {
+        const RADIUS = 90;
+        const STRENGTH = 0.35;
+        const MAX_PULL = 14;
+        const setters = split.chars.map((el) => ({
+          el,
+          x: gsap.quickTo(el, 'x', { duration: 0.35, ease: 'power3.out' }),
+          y: gsap.quickTo(el, 'y', { duration: 0.35, ease: 'power3.out' }),
+        }));
+        let raf = null;
+        let pointer = null;
+
+        function applyMagnet() {
+          raf = null;
+          if (!pointer) return;
+          setters.forEach(({ el, x, y }) => {
+            const r = el.getBoundingClientRect();
+            const cx = r.left + r.width / 2;
+            const cy = r.top + r.height / 2;
+            const dx = pointer.x - cx;
+            const dy = pointer.y - cy;
+            const dist = Math.hypot(dx, dy);
+            if (dist > RADIUS || dist < 0.001) {
+              x(0);
+              y(0);
+              return;
+            }
+            const falloff = 1 - dist / RADIUS;
+            const pull = Math.min(MAX_PULL, dist * STRENGTH * falloff);
+            x((dx / dist) * pull);
+            y((dy / dist) * pull);
+          });
+        }
+
+        const introEnd = performance.now() + 1200;
+        window.addEventListener('pointermove', (e) => {
+          if (performance.now() < introEnd) return;
+          if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+          const hr = headlineEl.getBoundingClientRect();
+          if (
+            e.clientX < hr.left - RADIUS || e.clientX > hr.right + RADIUS ||
+            e.clientY < hr.top - RADIUS || e.clientY > hr.bottom + RADIUS
+          ) {
+            pointer = null;
+            if (!raf) raf = requestAnimationFrame(applyMagnet);
+            return;
+          }
+          pointer = { x: e.clientX, y: e.clientY };
+          if (!raf) raf = requestAnimationFrame(applyMagnet);
+        }, { passive: true });
+      }
     }
 
     if (typeof ScrollTrigger !== 'undefined') {
